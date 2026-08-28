@@ -116,11 +116,7 @@ standalone methodological result in the paper.
 
 ## Literature Grounding
 
-A structured literature review (~40+ sources across seven clusters:
-tipping-point/phase-transition theory, game-theoretic content moderation,
-empirical Telegram/Russia network data, censorship ABMs, homophily-driven
-network formation, global sensitivity-analysis methodology, and
-cobweb/adaptive-expectations dynamics) has been compiled to support the
+A literature review has been compiled to support the
 theoretical framework, hypotheses, and methodology sections. Two close
 near-neighbor papers were identified for explicit positioning: Daymude,
 Axelrod & Forrest (*PNAS* 2025) as the closest formal-analytic self-censorship
