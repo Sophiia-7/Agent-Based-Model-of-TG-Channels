@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """
 main.py
 Entry point: runs a single baseline simulation and saves summary outputs.
