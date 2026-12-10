@@ -1,6 +1,4 @@
-# -*- coding: utf-8 -*-
 """
-clustering.py
 Latent exogenous cluster assignment (1-D k-means on political orientation)
 and post-hoc community detection on the generated repost network.
 """

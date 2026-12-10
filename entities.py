@@ -1,6 +1,4 @@
-# -*- coding: utf-8 -*-
 """
-entities.py
 Agent classes: Channel, Subscriber, Regulator, StrategicRegulator.
 """
 

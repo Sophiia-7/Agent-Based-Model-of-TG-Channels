@@ -1,6 +1,4 @@
-# -*- coding: utf-8 -*-
 """
-payoffs.py
 Utility functions for the sensitive-vs-informative posting decision:
 detection probability, expected/actual subscriber migration, and the
 probit discrete-choice rule. Fully vectorized across all channels.

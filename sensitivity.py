@@ -1,6 +1,4 @@
-# -*- coding: utf-8 -*-
 """
-sensitivity.py
 One-factor-at-a-time (OFAT) sensitivity analysis with multi-seed Monte
 Carlo replication, and optional multiprocessing.
 """

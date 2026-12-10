@@ -1,6 +1,4 @@
-# -*- coding: utf-8 -*-
 """
-demo_extensions.py
 Demonstrates the three extensions: sensitivity analysis, cluster analysis,
 and mechanical-vs-strategic regulator comparison.
 """

@@ -1,6 +1,4 @@
-# -*- coding: utf-8 -*-
 """
-analysis.py
 Aggregation of simulation results into DataFrames, plotting utilities,
 and a quick correlational check of the model's hypotheses.
 """

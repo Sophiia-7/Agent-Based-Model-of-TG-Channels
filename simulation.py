@@ -1,6 +1,4 @@
-# -*- coding: utf-8 -*-
 """
-simulation.py
 Orchestrates the model: initialization and the round-by-round scheduling
 of posting decisions, regulator action, and subscriber migration.
 """

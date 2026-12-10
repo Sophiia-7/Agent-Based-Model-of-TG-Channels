@@ -1,6 +1,4 @@
-# -*- coding: utf-8 -*-
 """
-network_generation.py
 Generates the subscription network and the inter-channel repost network,
 plus centrality and latent-cluster assignment.
 """

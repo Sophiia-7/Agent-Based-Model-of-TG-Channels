@@ -1,6 +1,4 @@
-# -*- coding: utf-8 -*-
 """
-config.py
 All model parameters in one place, as a dataclass, for easy sweeping in
 sensitivity analysis without touching model code.
 """
